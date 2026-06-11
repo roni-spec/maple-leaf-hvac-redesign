@@ -1,48 +1,46 @@
-// Sticky nav
+// ── Sticky nav
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 60);
+  nav.classList.toggle('scrolled', window.scrollY > 70);
 });
 
-// Mobile menu
-const hamburger = document.getElementById('hamburger');
-const mobileMenu = document.getElementById('mobileMenu');
-hamburger.addEventListener('click', () => {
-  mobileMenu.classList.toggle('open');
-});
-mobileMenu.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => mobileMenu.classList.remove('open'));
-});
+// ── Mobile menu
+const burger = document.getElementById('burger');
+const mobMenu = document.getElementById('mobMenu');
+const mobClose = document.getElementById('mobClose');
+burger.addEventListener('click', () => mobMenu.classList.add('open'));
+mobClose.addEventListener('click', () => mobMenu.classList.remove('open'));
+mobMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobMenu.classList.remove('open')));
 
-// Intersection Observer — fade-up
-const observer = new IntersectionObserver((entries) => {
+// ── Fade-up on scroll
+const fadeObs = new IntersectionObserver((entries) => {
   entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    if (e.isIntersecting) { e.target.classList.add('visible'); fadeObs.unobserve(e.target); }
   });
 }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+document.querySelectorAll('.fade-up').forEach(el => fadeObs.observe(el));
 
-// Counter animation
-const counterObs = new IntersectionObserver((entries) => {
+// ── Counter animation
+const cntObs = new IntersectionObserver((entries) => {
   entries.forEach(e => {
     if (!e.isIntersecting) return;
     const el = e.target;
     const target = parseInt(el.dataset.count);
-    const dur = 2000;
-    const start = Date.now();
+    const dur = 2200;
+    const t0 = Date.now();
     const tick = () => {
-      const p = Math.min((Date.now() - start) / dur, 1);
+      const p = Math.min((Date.now() - t0) / dur, 1);
       const ease = 1 - Math.pow(1 - p, 3);
       el.textContent = Math.round(ease * target).toLocaleString();
       if (p < 1) requestAnimationFrame(tick);
     };
     tick();
-    counterObs.unobserve(el);
+    cntObs.unobserve(el);
   });
 }, { threshold: 0.5 });
-document.querySelectorAll('[data-count]').forEach(el => counterObs.observe(el));
+document.querySelectorAll('[data-count]').forEach(el => cntObs.observe(el));
 
-// FAQ accordion
+// ── FAQ accordion
 document.querySelectorAll('.faq-q').forEach(q => {
   q.addEventListener('click', () => {
     const item = q.closest('.faq-item');
@@ -52,20 +50,29 @@ document.querySelectorAll('.faq-q').forEach(q => {
   });
 });
 
-// Form submit
+// ── Form submit
 function handleSubmit(e) {
   e.preventDefault();
   const btn = e.target.querySelector('.form-submit');
   const orig = btn.innerHTML;
-  btn.innerHTML = '<i class="fa-solid fa-check"></i> Request Sent!';
-  btn.style.background = 'linear-gradient(135deg,#27AE60,#1E8449)';
-  setTimeout(() => { btn.innerHTML = orig; btn.style.background = ''; e.target.reset(); }, 3500);
+  btn.innerHTML = '<i class="fa-solid fa-check"></i> Sent! We\'ll call you shortly.';
+  btn.style.background = 'linear-gradient(135deg,#16a34a,#15803d)';
+  btn.disabled = true;
+  setTimeout(() => {
+    btn.innerHTML = orig;
+    btn.style.background = '';
+    btn.disabled = false;
+    e.target.reset();
+  }, 4000);
 }
 
-// Smooth scroll
+// ── Smooth scroll
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
     const target = document.querySelector(a.getAttribute('href'));
     if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   });
 });
+
+// ── Add nav scrolled state on load if page was already scrolled
+if (window.scrollY > 70) nav.classList.add('scrolled');

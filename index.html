@@ -3,457 +3,855 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Maple Leaf HVAC | Heating, Cooling & Ventilation Experts</title>
+<title>Maple Leaf HVAC | Toronto's Trusted Heating & Cooling Experts</title>
+<meta name="description" content="Maple Leaf HVAC — Toronto's most trusted heating, ventilation and air conditioning company. TSSA licensed. Serving the GTA since 2012. Call (416) 555-0192.">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- NAV -->
+<!-- ═══════════════════════════════════════
+     NAVIGATION — Maple Leaf Header
+═══════════════════════════════════════ -->
 <nav class="nav" id="nav">
+  <!-- Maple leaf top accent bar -->
+  <div class="nav-leaf-bar">
+    <svg class="leaf-bar-svg" viewBox="0 0 1440 22" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 22 Q360 0 720 10 Q1080 20 1440 2 L1440 22 Z" fill="#C8102E"/>
+    </svg>
+  </div>
+
   <div class="container">
     <div class="nav-inner">
+
+      <!-- LOGO with maple leaf SVG -->
       <a href="#" class="nav-logo">
-        <div class="logo-icon">🍁</div>
+        <div class="logo-leaf">
+          <svg viewBox="0 0 56 64" fill="white" xmlns="http://www.w3.org/2000/svg">
+            <path d="M28 2 L25 12 L14 9 L19 20 L6 22 L15 30 L9 42 L21 37 L19 50 L28 43 L37 50 L35 37 L47 42 L41 30 L50 22 L37 20 L42 9 L31 12 Z"/>
+            <rect x="25.5" y="43" width="5" height="19" rx="2.5"/>
+          </svg>
+        </div>
         <div class="logo-text">
-          <strong>Maple Leaf HVAC</strong>
-          <span>Certified &amp; Trusted</span>
+          <strong>Maple Leaf <span>HVAC</span></strong>
+          <em>Toronto's Comfort Experts</em>
         </div>
       </a>
+
       <div class="nav-links">
         <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#process">How It Works</a>
+        <a href="#about">About Us</a>
+        <a href="#projects">Our Work</a>
         <a href="#reviews">Reviews</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </div>
-      <div class="nav-actions">
-        <a href="tel:8889982195" class="nav-phone"><i class="fa-solid fa-phone"></i>(888) 998-2195</a>
-        <a href="#contact" class="nav-btn">Book Now</a>
+
+      <div class="nav-right">
+        <a href="tel:4165550192" class="nav-phone">
+          <i class="fa-solid fa-phone-flip"></i>
+          <span>(416) 555-0192</span>
+        </a>
+        <a href="#contact" class="nav-cta">Free Estimate</a>
       </div>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
+
+      <button class="burger" id="burger">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
 </nav>
 
-<!-- MOBILE MENU -->
-<div class="mobile-menu" id="mobileMenu">
+<!-- Mobile Menu -->
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" id="mobClose"><i class="fa-solid fa-xmark"></i></button>
+  <div class="mob-logo">
+    <svg viewBox="0 0 56 64" fill="#C8102E" width="40"><path d="M28 2 L25 12 L14 9 L19 20 L6 22 L15 30 L9 42 L21 37 L19 50 L28 43 L37 50 L35 37 L47 42 L41 30 L50 22 L37 20 L42 9 L31 12 Z"/><rect x="25.5" y="43" width="5" height="19" rx="2.5"/></svg>
+    <strong>Maple Leaf HVAC</strong>
+  </div>
   <a href="#services">Services</a>
-  <a href="#about">About</a>
-  <a href="#process">How It Works</a>
+  <a href="#about">About Us</a>
+  <a href="#projects">Our Work</a>
   <a href="#reviews">Reviews</a>
   <a href="#faq">FAQ</a>
   <a href="#contact">Contact</a>
-  <a href="tel:8889982195" class="mobile-cta"><i class="fa-solid fa-phone"></i>(888) 998-2195</a>
+  <a href="tel:4165550192" class="mob-phone"><i class="fa-solid fa-phone-flip"></i>(416) 555-0192</a>
 </div>
 
-<!-- HERO -->
+<!-- ═══════════════════════════════════════
+     HERO
+═══════════════════════════════════════ -->
 <section class="hero" id="home">
-  <div class="hero-bg">
-    <div class="orb orb1"></div>
-    <div class="orb orb2"></div>
-    <div class="orb orb3"></div>
-    <div class="grid-overlay"></div>
+  <!-- Watermark maple leaf -->
+  <div class="hero-leaf-watermark" aria-hidden="true">
+    <svg viewBox="0 0 56 64" fill="rgba(255,255,255,0.03)" xmlns="http://www.w3.org/2000/svg">
+      <path d="M28 2 L25 12 L14 9 L19 20 L6 22 L15 30 L9 42 L21 37 L19 50 L28 43 L37 50 L35 37 L47 42 L41 30 L50 22 L37 20 L42 9 L31 12 Z"/>
+      <rect x="25.5" y="43" width="5" height="19" rx="2.5"/>
+    </svg>
   </div>
+  <div class="hero-grid-overlay" aria-hidden="true"></div>
+
   <div class="container">
     <div class="hero-layout">
-      <div class="hero-left">
-        <div class="hero-badge"><span class="pulse-dot"></span>Available 24/7 — Emergency Service</div>
-        <h1 class="hero-title">Your Home's <span class="red">Climate,</span><br><span class="blue">Perfectly</span> Controlled</h1>
-        <p class="hero-desc">Professional heating, ventilation, and air conditioning services for homes and businesses across Canada. Fast, reliable, and certified.</p>
+
+      <!-- LEFT: Content -->
+      <div class="hero-content">
+        <div class="hero-location">
+          <i class="fa-solid fa-location-dot"></i>
+          Proudly serving Toronto &amp; the GTA since 2012
+        </div>
+        <h1>Stay Comfortable <br><span class="text-red">Through Every</span><br>Canadian Season</h1>
+        <p class="hero-sub">From polar-vortex furnace emergencies to summer AC installations — Maple Leaf HVAC keeps 15,000+ GTA homes comfortable, year-round. TSSA licensed. Honest pricing. Guaranteed work.</p>
+
         <div class="hero-btns">
-          <a href="#contact" class="btn btn-red"><i class="fa-solid fa-calendar-check"></i>Book a Free Estimate</a>
-          <a href="tel:8889982195" class="btn btn-ghost"><i class="fa-solid fa-phone"></i>Call (888) 998-2195</a>
+          <a href="#contact" class="btn-primary">
+            <i class="fa-solid fa-calendar-check"></i> Book a Free Estimate
+          </a>
+          <a href="tel:4165550192" class="btn-outline-white">
+            <i class="fa-solid fa-phone-flip"></i> (416) 555-0192
+          </a>
         </div>
-        <div class="hero-stats">
-          <div class="hstat"><div class="hstat-val"><span class="red">15</span>K+</div><div class="hstat-lbl">Happy Clients</div></div>
-          <div class="hstat-div"></div>
-          <div class="hstat"><div class="hstat-val"><span class="red">98</span>%</div><div class="hstat-lbl">Satisfaction Rate</div></div>
-          <div class="hstat-div"></div>
-          <div class="hstat"><div class="hstat-val"><span class="red">24</span>/7</div><div class="hstat-lbl">Emergency Support</div></div>
-        </div>
-      </div>
-      <div class="hero-right">
-        <div class="hero-card">
-          <div class="hcard-grid">
-            <div class="hcard-item" style="--c:rgba(224,58,47,.15)">
-              <div class="hcard-icon" style="background:rgba(224,58,47,.15)">🔥</div>
-              <div class="hcard-name">Heating</div>
-              <div class="hcard-sub">Furnace &amp; boiler</div>
-            </div>
-            <div class="hcard-item" style="--c:rgba(0,180,216,.15)">
-              <div class="hcard-icon" style="background:rgba(0,180,216,.15)">❄️</div>
-              <div class="hcard-name">Cooling</div>
-              <div class="hcard-sub">AC install &amp; repair</div>
-            </div>
-            <div class="hcard-item" style="--c:rgba(39,174,96,.15)">
-              <div class="hcard-icon" style="background:rgba(39,174,96,.15)">💨</div>
-              <div class="hcard-name">Ventilation</div>
-              <div class="hcard-sub">Air quality systems</div>
-            </div>
-            <div class="hcard-item" style="--c:rgba(155,89,182,.15)">
-              <div class="hcard-icon" style="background:rgba(155,89,182,.15)">🌡️</div>
-              <div class="hcard-name">Smart Thermostat</div>
-              <div class="hcard-sub">Automated control</div>
-            </div>
+
+        <div class="hero-trust">
+          <div class="htrust-item">
+            <i class="fa-solid fa-shield-halved"></i>TSSA Licensed
           </div>
-          <div class="hero-emergency">
-            <div class="emerg-icon"><i class="fa-solid fa-bolt"></i></div>
-            <div class="emerg-text"><strong>Emergency Service</strong><span>24/7 rapid response anywhere in Canada</span></div>
-            <a href="tel:8889982195" class="emerg-phone">(888) 998-2195</a>
+          <div class="htrust-item">
+            <i class="fa-solid fa-star"></i>HomeStars 4.8★
+          </div>
+          <div class="htrust-item">
+            <i class="fa-solid fa-clock"></i>24/7 Emergency
+          </div>
+          <div class="htrust-item">
+            <i class="fa-solid fa-canadian-maple-leaf"></i>Canadian Owned
           </div>
         </div>
       </div>
+
+      <!-- RIGHT: Hero image placeholder -->
+      <div class="hero-img-wrap">
+        <div class="hero-img-frame">
+          <div class="img-ph tall">
+            <i class="fa-solid fa-camera"></i>
+            <span>Add Hero Image</span>
+            <small>Recommended: 800 × 900 px<br>Technician on the job / happy homeowner</small>
+          </div>
+          <!-- Floating badge on image -->
+          <div class="hero-badge-float">
+            <div class="hbf-icon"><i class="fa-solid fa-bolt"></i></div>
+            <div>
+              <strong>Emergency Service</strong>
+              <span>Avg. response: 90 min</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
+
+  <!-- Diagonal bottom cut -->
+  <div class="hero-cut" aria-hidden="true"></div>
 </section>
 
-<!-- TRUST BAR -->
-<div class="trust-bar">
+<!-- ═══════════════════════════════════════
+     TRUST / CERTIFICATION BAR
+═══════════════════════════════════════ -->
+<div class="cert-bar">
   <div class="container">
-    <div class="trust-inner">
-      <div class="trust-item"><i class="fa-solid fa-shield-halved"></i>Red Seal Certified</div>
-      <div class="trust-item"><i class="fa-solid fa-star"></i>HomeStars 4.8/5</div>
-      <div class="trust-item"><i class="fa-solid fa-clock"></i>Same-Day Service</div>
-      <div class="trust-item"><i class="fa-solid fa-canadian-maple-leaf"></i>Proudly Canadian</div>
-      <div class="trust-item"><i class="fa-solid fa-award"></i>Award Winner 2012–2025</div>
+    <div class="cert-inner">
+      <div class="cert-item">
+        <img src="https://placehold.co/80x32/0C1E3C/ffffff?text=TSSA" alt="TSSA Licensed" class="cert-logo">
+        <span>Licensed &amp; Regulated</span>
+      </div>
+      <div class="cert-div"></div>
+      <div class="cert-item">
+        <img src="https://placehold.co/80x32/C8102E/ffffff?text=HRAI" alt="HRAI Member" class="cert-logo">
+        <span>HRAI Member</span>
+      </div>
+      <div class="cert-div"></div>
+      <div class="cert-item">
+        <img src="https://placehold.co/80x32/F59E0B/ffffff?text=HomeStars" alt="HomeStars" class="cert-logo">
+        <span>Best of 2024</span>
+      </div>
+      <div class="cert-div"></div>
+      <div class="cert-item">
+        <img src="https://placehold.co/80x32/0C1E3C/ffffff?text=BBB+A%2B" alt="BBB Accredited" class="cert-logo">
+        <span>BBB Accredited A+</span>
+      </div>
+      <div class="cert-div"></div>
+      <div class="cert-item">
+        <img src="https://placehold.co/80x32/16a34a/ffffff?text=EnergyStar" alt="Energy Star" class="cert-logo">
+        <span>Energy Star Partner</span>
+      </div>
     </div>
   </div>
 </div>
 
-<!-- SERVICES -->
+<!-- ═══════════════════════════════════════
+     SERVICES
+═══════════════════════════════════════ -->
 <section class="section services" id="services">
   <div class="container">
     <div class="sec-head center fade-up">
-      <div class="sec-label">What We Do</div>
-      <h2 class="sec-title">Complete <span>HVAC</span> Solutions</h2>
-      <p class="sec-desc">From emergency repairs to full system installs, our certified technicians handle it all.</p>
+      <div class="sec-label"><span></span>What We Do<span></span></div>
+      <h2 class="sec-title">Complete HVAC <span>Solutions</span><br>for Every GTA Home</h2>
+      <p class="sec-desc">Whether your furnace dies at 2am in January or you need a new AC before July hits — we show up, we fix it, we back it with a written guarantee.</p>
     </div>
     <div class="services-grid">
+
       <div class="svc-card fade-up">
-        <div class="svc-icon" style="background:rgba(224,58,47,.1);color:#E03A2F"><i class="fa-solid fa-fire-flame-curved"></i></div>
-        <h3>Heating Systems</h3>
-        <p>Furnace installation, repair, and annual tune-ups. Keep your home warm through the harshest Canadian winters.</p>
-        <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        <div class="img-ph svc-ph">
+          <i class="fa-solid fa-camera"></i>
+          <span>Add Service Photo</span>
+          <small>600 × 380 px</small>
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon red"><i class="fa-solid fa-fire-flame-curved"></i></div>
+          <h3>Furnace &amp; Heating</h3>
+          <p>Installation, repair, and annual maintenance for gas furnaces, boilers, and heat pumps. We service all major brands — Lennox, Carrier, Trane, Goodman.</p>
+          <ul class="svc-bullets">
+            <li><i class="fa-solid fa-check"></i> Same-day emergency repair</li>
+            <li><i class="fa-solid fa-check"></i> Enbridge rebate eligible units</li>
+            <li><i class="fa-solid fa-check"></i> 10-year parts warranty available</li>
+          </ul>
+          <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
       </div>
+
       <div class="svc-card fade-up" style="--d:.1s">
-        <div class="svc-icon" style="background:rgba(0,180,216,.1);color:#00B4D8"><i class="fa-solid fa-snowflake"></i></div>
-        <h3>Air Conditioning</h3>
-        <p>Central AC installation and repair, split systems, and seasonal maintenance to keep you cool all summer.</p>
-        <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        <div class="img-ph svc-ph">
+          <i class="fa-solid fa-camera"></i>
+          <span>Add Service Photo</span>
+          <small>600 × 380 px</small>
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon blue"><i class="fa-solid fa-snowflake"></i></div>
+          <h3>Air Conditioning</h3>
+          <p>Central AC, ductless mini-splits, and heat pumps for Toronto summers. Fast install, proper sizing, and lifetime support from our team.</p>
+          <ul class="svc-bullets">
+            <li><i class="fa-solid fa-check"></i> Free cooling load assessment</li>
+            <li><i class="fa-solid fa-check"></i> Canada Greener Homes Grant eligible</li>
+            <li><i class="fa-solid fa-check"></i> Daikin, Mitsubishi, Bosch specialists</li>
+          </ul>
+          <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
       </div>
+
       <div class="svc-card fade-up" style="--d:.2s">
-        <div class="svc-icon" style="background:rgba(39,174,96,.1);color:#27AE60"><i class="fa-solid fa-wind"></i></div>
-        <h3>Ventilation &amp; IAQ</h3>
-        <p>HRV/ERV systems, duct cleaning, air purifiers, and humidity control for healthier indoor air quality.</p>
-        <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        <div class="img-ph svc-ph">
+          <i class="fa-solid fa-camera"></i>
+          <span>Add Service Photo</span>
+          <small>600 × 380 px</small>
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon green"><i class="fa-solid fa-wind"></i></div>
+          <h3>Ventilation &amp; Air Quality</h3>
+          <p>HRV/ERV systems, duct cleaning, HEPA filtration, and humidity control — because Ontario winters make indoor air quality a real concern.</p>
+          <ul class="svc-bullets">
+            <li><i class="fa-solid fa-check"></i> Health Canada compliant systems</li>
+            <li><i class="fa-solid fa-check"></i> Duct sealing &amp; cleaning</li>
+            <li><i class="fa-solid fa-check"></i> Allergen &amp; mold prevention</li>
+          </ul>
+          <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
       </div>
+
       <div class="svc-card fade-up" style="--d:.3s">
-        <div class="svc-icon" style="background:rgba(155,89,182,.1);color:#9B59B6"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-        <h3>Emergency Repairs</h3>
-        <p>24/7 emergency HVAC repairs. No heat in winter or no AC in summer? We dispatch fast, day or night.</p>
-        <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        <div class="img-ph svc-ph">
+          <i class="fa-solid fa-camera"></i>
+          <span>Add Service Photo</span>
+          <small>600 × 380 px</small>
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon purple"><i class="fa-solid fa-bolt"></i></div>
+          <h3>24/7 Emergency Repairs</h3>
+          <p>No heat on a February night in Toronto? We'll be there. Guaranteed dispatch within 90 minutes across the GTA, any time of day or night.</p>
+          <ul class="svc-bullets">
+            <li><i class="fa-solid fa-check"></i> 90-min average dispatch time</li>
+            <li><i class="fa-solid fa-check"></i> No after-hours surcharge on labour</li>
+            <li><i class="fa-solid fa-check"></i> Fully stocked service vans</li>
+          </ul>
+          <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
       </div>
+
       <div class="svc-card fade-up" style="--d:.4s">
-        <div class="svc-icon" style="background:rgba(243,156,18,.1);color:#F39C12"><i class="fa-solid fa-temperature-half"></i></div>
-        <h3>Smart Thermostats</h3>
-        <p>Nest, Ecobee, and smart thermostat installation with full setup and Wi-Fi integration for ultimate control.</p>
-        <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        <div class="img-ph svc-ph">
+          <i class="fa-solid fa-camera"></i>
+          <span>Add Service Photo</span>
+          <small>600 × 380 px</small>
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon gold"><i class="fa-solid fa-temperature-half"></i></div>
+          <h3>Smart Thermostats</h3>
+          <p>Ecobee (made in Toronto!) and Nest installation with full Wi-Fi setup, scheduling, and integration with your smart home. Pair with Enbridge rebates.</p>
+          <ul class="svc-bullets">
+            <li><i class="fa-solid fa-check"></i> Ecobee SmartThermostat specialist</li>
+            <li><i class="fa-solid fa-check"></i> Up to $100 Enbridge rebate</li>
+            <li><i class="fa-solid fa-check"></i> Remote diagnostics enabled</li>
+          </ul>
+          <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
       </div>
+
       <div class="svc-card fade-up" style="--d:.5s">
-        <div class="svc-icon" style="background:rgba(13,27,62,.08);color:#0D1B3E"><i class="fa-solid fa-calendar-check"></i></div>
-        <h3>Maintenance Plans</h3>
-        <p>Annual service plans to keep your system running efficiently year-round with priority scheduling included.</p>
-        <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        <div class="img-ph svc-ph">
+          <i class="fa-solid fa-camera"></i>
+          <span>Add Service Photo</span>
+          <small>600 × 380 px</small>
+        </div>
+        <div class="svc-body">
+          <div class="svc-icon navy"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Annual Maintenance Plans</h3>
+          <p>Priority service, annual tune-ups, and discounted repairs. Our Maple Shield plan keeps your system warranty-valid and your energy bills low.</p>
+          <ul class="svc-bullets">
+            <li><i class="fa-solid fa-check"></i> Spring AC + Fall furnace tune-ups</li>
+            <li><i class="fa-solid fa-check"></i> Priority emergency queue</li>
+            <li><i class="fa-solid fa-check"></i> 15% discount on all parts</li>
+          </ul>
+          <a href="#contact" class="svc-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
       </div>
+
     </div>
   </div>
 </section>
 
-<!-- WHY US -->
-<section class="section why-us" id="about">
-  <div class="why-bg-grid"></div>
+<!-- ═══════════════════════════════════════
+     ABOUT / WHO WE ARE
+═══════════════════════════════════════ -->
+<section class="section about" id="about">
   <div class="container">
-    <div class="why-grid">
-      <div class="why-left fade-up">
-        <div class="sec-label" style="color:#00B4D8">Why Choose Us</div>
-        <h2 class="sec-title white">Canada's Most <span style="color:#00B4D8">Trusted</span> HVAC Team</h2>
-        <p class="sec-desc" style="color:rgba(255,255,255,.6)">Over a decade of experience serving Canadian homes and businesses with honest, reliable HVAC service.</p>
-        <div class="why-points">
-          <div class="why-point">
-            <div class="why-icon"><i class="fa-solid fa-bolt"></i></div>
-            <div><h4>Fast Response Times</h4><p>Average dispatch under 2 hours. Emergencies answered in minutes.</p></div>
+    <div class="about-layout">
+
+      <!-- LEFT: Photos -->
+      <div class="about-imgs fade-up">
+        <div class="about-img-main">
+          <div class="img-ph tall-rect">
+            <i class="fa-solid fa-camera"></i>
+            <span>Add Team / Owner Photo</span>
+            <small>Recommended: 600 × 750 px<br>Owner portrait or team group photo</small>
           </div>
-          <div class="why-point">
-            <div class="why-icon"><i class="fa-solid fa-dollar-sign"></i></div>
-            <div><h4>Transparent Pricing</h4><p>Upfront quotes with no hidden fees. You know the price before we start.</p></div>
+        </div>
+        <div class="about-img-secondary">
+          <div class="img-ph square">
+            <i class="fa-solid fa-camera"></i>
+            <span>Add Truck / Office Photo</span>
+            <small>400 × 400 px</small>
           </div>
-          <div class="why-point">
-            <div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div>
-            <div><h4>Licensed &amp; Insured</h4><p>All technicians are Red Seal certified and fully insured.</p></div>
-          </div>
-          <div class="why-point">
-            <div class="why-icon"><i class="fa-solid fa-leaf"></i></div>
-            <div><h4>Energy-Efficient Solutions</h4><p>High-efficiency systems that lower your energy bills long-term.</p></div>
+          <div class="about-cert-badge">
+            <svg viewBox="0 0 56 64" fill="#C8102E" width="32"><path d="M28 2 L25 12 L14 9 L19 20 L6 22 L15 30 L9 42 L21 37 L19 50 L28 43 L37 50 L35 37 L47 42 L41 30 L50 22 L37 20 L42 9 L31 12 Z"/><rect x="25.5" y="43" width="5" height="19" rx="2.5"/></svg>
+            <div>
+              <strong>Est. 2012</strong>
+              <span>Toronto, Ontario</span>
+            </div>
           </div>
         </div>
       </div>
-      <div class="why-right fade-up">
-        <div class="stat-card wide">
-          <div class="stat-num red" data-count="15000">0</div>
-          <div class="stat-lbl">Satisfied Customers Across Canada</div>
+
+      <!-- RIGHT: Content -->
+      <div class="about-content fade-up">
+        <div class="sec-label"><span></span>Our Story<span></span></div>
+        <h2 class="sec-title">Born in Toronto.<br>Built for <span>Canadian Winters.</span></h2>
+        <p>Maple Leaf HVAC was founded in 2012 by a Red Seal–certified technician who grew up in Scarborough and wanted to build the kind of HVAC company he'd trust in his own parents' home — honest, fast, and properly licensed.</p>
+        <p style="margin-top:16px">Today we're a team of 20+ certified technicians covering the entire Greater Toronto Area, from Etobicoke to Scarborough, North York to Mississauga. We know what a polar vortex does to a 15-year-old furnace. We know Enbridge's rebate programs inside out. And we answer the phone at 3am when your heat stops working.</p>
+
+        <div class="about-credentials">
+          <div class="cred-item">
+            <i class="fa-solid fa-id-card"></i>
+            <div><strong>TSSA Licensed</strong><span>Gas Technician G1 &amp; G2</span></div>
+          </div>
+          <div class="cred-item">
+            <i class="fa-solid fa-leaf"></i>
+            <div><strong>Energy Efficiency</strong><span>Canada Greener Homes Partner</span></div>
+          </div>
+          <div class="cred-item">
+            <i class="fa-solid fa-medal"></i>
+            <div><strong>Red Seal Certified</strong><span>All senior technicians</span></div>
+          </div>
+          <div class="cred-item">
+            <i class="fa-solid fa-building"></i>
+            <div><strong>HRAI Member</strong><span>Industry accredited</span></div>
+          </div>
         </div>
-        <div class="stat-card">
-          <div class="stat-num blue" data-count="12">0</div>
-          <div class="stat-lbl">Years in Business</div>
+
+        <a href="#contact" class="btn-primary" style="margin-top:32px; display:inline-flex">
+          <i class="fa-solid fa-calendar-check"></i> Book a Free Home Assessment
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     OUR WORK / GALLERY
+═══════════════════════════════════════ -->
+<section class="section projects" id="projects">
+  <div class="container">
+    <div class="sec-head center fade-up">
+      <div class="sec-label"><span></span>Recent Projects<span></span></div>
+      <h2 class="sec-title">Real Work, <span>Real Toronto Homes</span></h2>
+      <p class="sec-desc">Every job we finish we're proud to put our name on. Here's a look at recent installations and repairs across the GTA.</p>
+    </div>
+    <div class="gallery-grid fade-up">
+      <div class="gallery-item tall">
+        <div class="img-ph fill">
+          <i class="fa-solid fa-camera"></i>
+          <span>Project Photo</span>
+          <small>Furnace installation — North York<br>400 × 700 px</small>
         </div>
-        <div class="stat-card">
-          <div class="stat-num red" data-count="98">0</div>
-          <div class="stat-lbl">% Satisfaction Rate</div>
+        <div class="gallery-overlay">
+          <strong>High-Efficiency Furnace Install</strong>
+          <span>North York, ON</span>
         </div>
-        <div class="stat-card">
-          <div class="stat-num blue" data-count="50">0</div>
-          <div class="stat-lbl">Certified Technicians</div>
+      </div>
+      <div class="gallery-item">
+        <div class="img-ph fill">
+          <i class="fa-solid fa-camera"></i>
+          <span>Project Photo</span>
+          <small>AC installation<br>400 × 340 px</small>
+        </div>
+        <div class="gallery-overlay">
+          <strong>Daikin AC Install</strong>
+          <span>Etobicoke, ON</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="img-ph fill">
+          <i class="fa-solid fa-camera"></i>
+          <span>Project Photo</span>
+          <small>Ductwork / HRV<br>400 × 340 px</small>
+        </div>
+        <div class="gallery-overlay">
+          <strong>HRV System + Ductwork</strong>
+          <span>Scarborough, ON</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="img-ph fill">
+          <i class="fa-solid fa-camera"></i>
+          <span>Project Photo</span>
+          <small>Smart thermostat<br>400 × 340 px</small>
+        </div>
+        <div class="gallery-overlay">
+          <strong>Ecobee Smart Thermostat</strong>
+          <span>Mississauga, ON</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="img-ph fill">
+          <i class="fa-solid fa-camera"></i>
+          <span>Project Photo</span>
+          <small>Commercial HVAC<br>400 × 340 px</small>
+        </div>
+        <div class="gallery-overlay">
+          <strong>Commercial HVAC</strong>
+          <span>Downtown Toronto, ON</span>
+        </div>
+      </div>
+      <div class="gallery-item tall">
+        <div class="img-ph fill">
+          <i class="fa-solid fa-camera"></i>
+          <span>Project Photo</span>
+          <small>Heat pump system<br>400 × 700 px</small>
+        </div>
+        <div class="gallery-overlay">
+          <strong>Cold-Climate Heat Pump</strong>
+          <span>Vaughan, ON</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PROCESS -->
+<!-- ═══════════════════════════════════════
+     STATS / WHY US
+═══════════════════════════════════════ -->
+<section class="stats-section">
+  <div class="stats-leaf-bg" aria-hidden="true">
+    <svg viewBox="0 0 56 64" fill="rgba(255,255,255,0.04)" xmlns="http://www.w3.org/2000/svg">
+      <path d="M28 2 L25 12 L14 9 L19 20 L6 22 L15 30 L9 42 L21 37 L19 50 L28 43 L37 50 L35 37 L47 42 L41 30 L50 22 L37 20 L42 9 L31 12 Z"/>
+      <rect x="25.5" y="43" width="5" height="19" rx="2.5"/>
+    </svg>
+  </div>
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat fade-up">
+        <div class="stat-n red" data-count="15000">0</div>
+        <div class="stat-l">GTA homes served</div>
+      </div>
+      <div class="stat fade-up" style="--d:.1s">
+        <div class="stat-n white" data-count="12">0</div>
+        <div class="stat-l">Years in Toronto</div>
+      </div>
+      <div class="stat fade-up" style="--d:.2s">
+        <div class="stat-n red" data-count="98">0</div>
+        <div class="stat-l">% satisfaction rate</div>
+      </div>
+      <div class="stat fade-up" style="--d:.3s">
+        <div class="stat-n white" data-count="90">0</div>
+        <div class="stat-l">Min. avg response time</div>
+      </div>
+    </div>
+    <div class="stats-tagline fade-up">
+      <svg viewBox="0 0 56 64" fill="#C8102E" width="28"><path d="M28 2 L25 12 L14 9 L19 20 L6 22 L15 30 L9 42 L21 37 L19 50 L28 43 L37 50 L35 37 L47 42 L41 30 L50 22 L37 20 L42 9 L31 12 Z"/><rect x="25.5" y="43" width="5" height="19" rx="2.5"/></svg>
+      <span>Serving Etobicoke · North York · Scarborough · Mississauga · Brampton · Vaughan · Markham · Richmond Hill</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     PROCESS
+═══════════════════════════════════════ -->
 <section class="section process" id="process">
   <div class="container">
     <div class="sec-head center fade-up">
-      <div class="sec-label">Simple Steps</div>
-      <h2 class="sec-title">How It <span>Works</span></h2>
-      <p class="sec-desc">Getting your HVAC system fixed or installed is simple and stress-free.</p>
+      <div class="sec-label"><span></span>How It Works<span></span></div>
+      <h2 class="sec-title">Simple. Fast. <span>Done Right.</span></h2>
     </div>
-    <div class="steps">
-      <div class="step fade-up">
-        <div class="step-num">01</div>
-        <h3>Contact Us</h3>
-        <p>Call, text, or fill out our online form. We respond within minutes.</p>
+    <div class="process-track">
+      <div class="process-line" aria-hidden="true"></div>
+      <div class="proc-step fade-up">
+        <div class="proc-num">01</div>
+        <div class="proc-icon"><i class="fa-solid fa-phone-flip"></i></div>
+        <h3>Call or Book Online</h3>
+        <p>Reach us at (416) 555-0192 or fill out the form. We respond within 15 minutes during business hours — faster for emergencies.</p>
       </div>
-      <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
-      <div class="step fade-up" style="--d:.1s">
-        <div class="step-num">02</div>
-        <h3>Free Estimate</h3>
-        <p>A certified tech visits, diagnoses, and provides a transparent quote.</p>
+      <div class="proc-step fade-up" style="--d:.1s">
+        <div class="proc-num">02</div>
+        <div class="proc-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+        <h3>Free On-Site Estimate</h3>
+        <p>A licensed tech visits your home, diagnoses the issue or assesses the install, and gives you a written quote. No surprises.</p>
       </div>
-      <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
-      <div class="step fade-up" style="--d:.2s">
-        <div class="step-num">03</div>
-        <h3>We Get to Work</h3>
-        <p>Our team repairs or installs your system quickly and cleanly.</p>
+      <div class="proc-step fade-up" style="--d:.2s">
+        <div class="proc-num">03</div>
+        <div class="proc-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <h3>Expert Installation</h3>
+        <p>Your certified technician completes the work cleanly and professionally. Every install is inspected and tested before we leave.</p>
       </div>
-      <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
-      <div class="step fade-up" style="--d:.3s">
-        <div class="step-num">04</div>
-        <h3>Stay Comfortable</h3>
-        <p>Enjoy perfect home comfort — backed by our satisfaction guarantee.</p>
+      <div class="proc-step fade-up" style="--d:.3s">
+        <div class="proc-num">04</div>
+        <div class="proc-icon"><i class="fa-solid fa-heart"></i></div>
+        <h3>Backed by Guarantee</h3>
+        <p>All work is backed by our written satisfaction guarantee. We'll make it right — no questions, no excuses.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- REVIEWS -->
+<!-- ═══════════════════════════════════════
+     REVIEWS
+═══════════════════════════════════════ -->
 <section class="section reviews" id="reviews">
   <div class="container">
     <div class="reviews-head fade-up">
       <div>
-        <div class="sec-label">Customer Reviews</div>
-        <h2 class="sec-title">What Our Clients <span>Say</span></h2>
+        <div class="sec-label"><span></span>Customer Reviews<span></span></div>
+        <h2 class="sec-title">Real Reviews from <span>Real Torontonians</span></h2>
       </div>
-      <div class="rating-badge">
-        <span class="stars">★★★★★</span>
-        <strong>4.8/5</strong>
-        <span>on HomeStars</span>
+      <div class="overall-rating">
+        <div class="or-stars">★★★★★</div>
+        <div class="or-score">4.8</div>
+        <div class="or-meta">out of 5<br><span>847 verified reviews</span></div>
       </div>
     </div>
     <div class="reviews-grid">
-      <div class="review-card fade-up">
-        <div class="stars gold">★★★★★</div>
-        <p>"Our furnace broke on the coldest night of the year. Maple Leaf HVAC had a tech at our door within 90 minutes. Absolutely incredible service!"</p>
-        <div class="reviewer">
-          <div class="avatar" style="background:linear-gradient(135deg,#E03A2F,#B52A20)">SJ</div>
-          <div><div class="rev-name">Sarah J.</div><div class="rev-loc">Toronto, ON</div></div>
+
+      <div class="rev-card fade-up">
+        <div class="rev-top">
+          <div class="img-ph avatar-ph">
+            <i class="fa-solid fa-user"></i>
+            <small>Photo</small>
+          </div>
+          <div>
+            <div class="rev-name">Sarah K.</div>
+            <div class="rev-loc"><i class="fa-solid fa-location-dot"></i> North York, ON</div>
+            <div class="rev-stars">★★★★★</div>
+          </div>
         </div>
+        <p>"Our furnace gave out during last February's cold snap — -22°C outside. I called Maple Leaf HVAC at 11pm and they had a tech at our door by 12:30am. Fixed it by 2am. I literally cried from relief. These guys are the real deal."</p>
+        <div class="rev-badge"><i class="fa-solid fa-shield-halved"></i> Verified HomeStars Review</div>
       </div>
-      <div class="review-card fade-up" style="--d:.1s">
-        <div class="stars gold">★★★★★</div>
-        <p>"Replaced our entire HVAC system last spring. Professional, punctual, and the new system is incredibly efficient. Our energy bill dropped 30%!"</p>
-        <div class="reviewer">
-          <div class="avatar" style="background:linear-gradient(135deg,#00B4D8,#0077B6)">ML</div>
-          <div><div class="rev-name">Michael L.</div><div class="rev-loc">Vancouver, BC</div></div>
+
+      <div class="rev-card fade-up" style="--d:.1s">
+        <div class="rev-top">
+          <div class="img-ph avatar-ph">
+            <i class="fa-solid fa-user"></i>
+            <small>Photo</small>
+          </div>
+          <div>
+            <div class="rev-name">Marcus T.</div>
+            <div class="rev-loc"><i class="fa-solid fa-location-dot"></i> Etobicoke, ON</div>
+            <div class="rev-stars">★★★★★</div>
+          </div>
         </div>
+        <p>"Replaced our 20-year-old Carrier with a new Lennox. The tech explained everything, helped us apply for the Enbridge rebate ($650 back), and the install was done in one day. Our gas bill dropped 28% the first month. Absolutely worth it."</p>
+        <div class="rev-badge"><i class="fa-solid fa-shield-halved"></i> Verified Google Review</div>
       </div>
-      <div class="review-card fade-up" style="--d:.2s">
-        <div class="stars gold">★★★★★</div>
-        <p>"Best HVAC company I've ever dealt with. Installed a smart thermostat, explained everything clearly, and the price was exactly what they quoted."</p>
-        <div class="reviewer">
-          <div class="avatar" style="background:linear-gradient(135deg,#27AE60,#1E8449)">AP</div>
-          <div><div class="rev-name">Amanda P.</div><div class="rev-loc">Calgary, AB</div></div>
+
+      <div class="rev-card fade-up" style="--d:.2s">
+        <div class="rev-top">
+          <div class="img-ph avatar-ph">
+            <i class="fa-solid fa-user"></i>
+            <small>Photo</small>
+          </div>
+          <div>
+            <div class="rev-name">Priya &amp; Raj M.</div>
+            <div class="rev-loc"><i class="fa-solid fa-location-dot"></i> Scarborough, ON</div>
+            <div class="rev-stars">★★★★★</div>
+          </div>
         </div>
+        <p>"We've used three HVAC companies over the years and Maple Leaf is the first one we'll actually call back. Transparent pricing, arrived exactly when they said, and didn't try to upsell us on something we didn't need. Refreshing."</p>
+        <div class="rev-badge"><i class="fa-solid fa-shield-halved"></i> Verified HomeStars Review</div>
       </div>
+
+    </div>
+    <div class="reviews-cta fade-up">
+      <span>Join 847+ satisfied GTA homeowners</span>
+      <a href="#contact" class="btn-primary"><i class="fa-solid fa-calendar-check"></i> Book Your Free Estimate</a>
     </div>
   </div>
 </section>
 
-<!-- FAQ -->
+<!-- ═══════════════════════════════════════
+     FAQ
+═══════════════════════════════════════ -->
 <section class="section faq" id="faq">
   <div class="container">
     <div class="faq-layout">
       <div class="faq-left fade-up">
-        <div class="sec-label">FAQ</div>
-        <h2 class="sec-title">Common <span>Questions</span></h2>
-        <p class="sec-desc">Can't find your answer? Call us anytime.</p>
-        <div class="faq-cta">
-          <h3>Need Help Right Now?</h3>
-          <p>Our team is available 24/7 for emergencies and same-day service calls.</p>
-          <a href="tel:8889982195" class="faq-phone"><i class="fa-solid fa-phone"></i>(888) 998-2195</a>
+        <div class="sec-label"><span></span>FAQ<span></span></div>
+        <h2 class="sec-title">Questions We Hear <span>Every Day</span></h2>
+        <p class="sec-desc">If yours isn't here, call us — we love talking HVAC.</p>
+        <div class="faq-contact-card">
+          <div class="fcc-top">
+            <div class="img-ph fcc-ph">
+              <i class="fa-solid fa-camera"></i>
+              <small>Add staff photo<br>200 × 200 px</small>
+            </div>
+            <div>
+              <strong>Speak with a technician</strong>
+              <span>Available 7 days a week</span>
+            </div>
+          </div>
+          <a href="tel:4165550192" class="fcc-phone"><i class="fa-solid fa-phone-flip"></i>(416) 555-0192</a>
+          <a href="#contact" class="btn-primary" style="width:100%;justify-content:center;margin-top:12px">Book Online</a>
         </div>
       </div>
       <div class="faq-list fade-up">
         <div class="faq-item">
-          <div class="faq-q"><span>How often should I service my HVAC system?</span><div class="faq-icon"><i class="fa-solid fa-plus"></i></div></div>
-          <div class="faq-a"><div class="faq-a-inner">We recommend annual maintenance — once in spring for your cooling system and once in fall for your heating system. Regular tune-ups prevent breakdowns and extend system life by years.</div></div>
+          <div class="faq-q"><span>How often should I service my furnace in Ontario?</span><div class="faq-ico"><i class="fa-solid fa-plus"></i></div></div>
+          <div class="faq-a"><div class="faq-inner">Every fall, before heating season. Ontario's natural gas system requires your furnace to work hard from October through April. Annual cleaning also keeps your Enbridge rebate eligibility intact and prevents the most common winter breakdowns.</div></div>
         </div>
         <div class="faq-item">
-          <div class="faq-q"><span>Do you offer emergency service on weekends and holidays?</span><div class="faq-icon"><i class="fa-solid fa-plus"></i></div></div>
-          <div class="faq-a"><div class="faq-a-inner">Yes! We provide 24/7 emergency HVAC service including weekends, holidays, and after hours. HVAC emergencies don't follow a schedule, and neither do we.</div></div>
+          <div class="faq-q"><span>Do you service my area in the GTA?</span><div class="faq-ico"><i class="fa-solid fa-plus"></i></div></div>
+          <div class="faq-a"><div class="faq-inner">Yes — we cover the entire Greater Toronto Area: Toronto (all neighbourhoods), Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Thornhill, Oakville, Burlington, and Hamilton. Call us to confirm your address.</div></div>
         </div>
         <div class="faq-item">
-          <div class="faq-q"><span>How long does a full HVAC installation take?</span><div class="faq-icon"><i class="fa-solid fa-plus"></i></div></div>
-          <div class="faq-a"><div class="faq-a-inner">Most standard residential installations are completed in one day. Complex systems may take two days. We'll give you a clear timeline during your free estimate.</div></div>
+          <div class="faq-q"><span>Can you help me apply for government rebates?</span><div class="faq-ico"><i class="fa-solid fa-plus"></i></div></div>
+          <div class="faq-a"><div class="faq-inner">Absolutely. We handle the Canada Greener Homes Grant paperwork, Enbridge Home Efficiency Rebate applications, and any municipal programs you qualify for. Most customers get back $500–$5,000 depending on the upgrade.</div></div>
         </div>
         <div class="faq-item">
-          <div class="faq-q"><span>What brands do you service and install?</span><div class="faq-icon"><i class="fa-solid fa-plus"></i></div></div>
-          <div class="faq-a"><div class="faq-a-inner">We service all major brands including Lennox, Carrier, Trane, Goodman, York, Daikin, Mitsubishi, and more. For new installs, we recommend the best brand for your budget and home size.</div></div>
+          <div class="faq-q"><span>What if my system breaks in the middle of the night?</span><div class="faq-ico"><i class="fa-solid fa-plus"></i></div></div>
+          <div class="faq-a"><div class="faq-inner">Call (416) 555-0192 — we answer 24/7. Our emergency team covers the GTA around the clock with a guaranteed 90-minute response window. We don't charge extra for night or weekend call-outs on labour.</div></div>
         </div>
         <div class="faq-item">
-          <div class="faq-q"><span>Do you offer financing for new HVAC systems?</span><div class="faq-icon"><i class="fa-solid fa-plus"></i></div></div>
-          <div class="faq-a"><div class="faq-a-inner">Yes, we offer flexible financing options through several partners. Low monthly payments make it easy to invest in a quality system without the full upfront cost.</div></div>
+          <div class="faq-q"><span>Is it better to repair or replace my old furnace?</span><div class="faq-ico"><i class="fa-solid fa-plus"></i></div></div>
+          <div class="faq-a"><div class="faq-inner">We follow the 50% rule: if the repair costs more than 50% of a new unit, replacement usually makes more sense — especially with today's high-efficiency options. We'll give you an honest recommendation and never push an unnecessary replacement.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span>Do you offer financing?</span><div class="faq-ico"><i class="fa-solid fa-plus"></i></div></div>
+          <div class="faq-a"><div class="faq-inner">Yes. We partner with several Canadian financing providers for 0% interest on approved equipment installations. You can get approved in minutes during your free estimate appointment.</div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
+<!-- ═══════════════════════════════════════
+     CONTACT
+═══════════════════════════════════════ -->
 <section class="section contact" id="contact">
-  <div class="contact-glow"></div>
+  <div class="contact-leaf-bg" aria-hidden="true">
+    <svg viewBox="0 0 56 64" fill="rgba(255,255,255,0.035)"><path d="M28 2 L25 12 L14 9 L19 20 L6 22 L15 30 L9 42 L21 37 L19 50 L28 43 L37 50 L35 37 L47 42 L41 30 L50 22 L37 20 L42 9 L31 12 Z"/><rect x="25.5" y="43" width="5" height="19" rx="2.5"/></svg>
+  </div>
   <div class="container">
     <div class="contact-layout">
+
+      <!-- LEFT -->
       <div class="contact-left fade-up">
-        <div class="sec-label" style="color:#00B4D8">Get In Touch</div>
-        <h2 class="sec-title white">Ready to Get <span>Started?</span></h2>
-        <p class="sec-desc" style="color:rgba(255,255,255,.6)">Book your free estimate or emergency service today. We respond fast.</p>
-        <div class="contact-info">
-          <div class="cinfo-item"><div class="cinfo-icon"><i class="fa-solid fa-phone"></i></div><div><strong>(888) 998-2195</strong><span>24/7 — Call or Text Anytime</span></div></div>
-          <div class="cinfo-item"><div class="cinfo-icon"><i class="fa-solid fa-envelope"></i></div><div><strong>info@mapleleafhvac.ca</strong><span>Reply within 1 business hour</span></div></div>
-          <div class="cinfo-item"><div class="cinfo-icon"><i class="fa-solid fa-location-dot"></i></div><div><strong>Greater Toronto Area &amp; Beyond</strong><span>Serving Ontario, BC, and Alberta</span></div></div>
-          <div class="cinfo-item"><div class="cinfo-icon"><i class="fa-solid fa-clock"></i></div><div><strong>Mon–Fri: 7am–9pm | Sat–Sun: 8am–6pm</strong><span>Emergency service 24/7</span></div></div>
+        <div class="sec-label" style="color:#ADE8F4"><span style="background:#ADE8F4"></span>Get In Touch<span style="background:#ADE8F4"></span></div>
+        <h2 class="sec-title white">Ready to Get <span style="color:#ADE8F4">Comfortable?</span></h2>
+        <p style="color:rgba(255,255,255,.62);font-size:16px;line-height:1.8;margin-bottom:36px">Book a free estimate or emergency service. A real person answers every call — no call centre, no hold music.</p>
+
+        <div class="contact-details">
+          <a href="tel:4165550192" class="cd-item">
+            <div class="cd-icon"><i class="fa-solid fa-phone-flip"></i></div>
+            <div><strong>(416) 555-0192</strong><span>24/7 — No hold music</span></div>
+          </a>
+          <a href="mailto:service@mapleleafhvac.ca" class="cd-item">
+            <div class="cd-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div><strong>service@mapleleafhvac.ca</strong><span>Response within 2 hours</span></div>
+          </a>
+          <div class="cd-item">
+            <div class="cd-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div><strong>1450 O'Connor Drive, Toronto, ON</strong><span>GTA + surrounding areas</span></div>
+          </div>
+          <div class="cd-item">
+            <div class="cd-icon"><i class="fa-solid fa-clock"></i></div>
+            <div><strong>Mon–Fri: 7am–9pm · Sat–Sun: 8am–6pm</strong><span>Emergencies: 24/7</span></div>
+          </div>
+        </div>
+
+        <!-- Map placeholder -->
+        <div class="map-ph fade-up">
+          <div class="img-ph map-inner">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <span>Add Google Maps Embed</span>
+            <small>Paste your Google Maps embed code here<br>Toronto, ON service area map</small>
+          </div>
         </div>
       </div>
+
+      <!-- RIGHT: Form -->
       <div class="fade-up">
         <form class="contact-form" onsubmit="handleSubmit(event)">
-          <h3>Request a Free Estimate</h3>
-          <div class="form-row">
-            <div class="fg"><label>First Name</label><input type="text" placeholder="John" required></div>
-            <div class="fg"><label>Last Name</label><input type="text" placeholder="Smith" required></div>
+          <div class="form-header">
+            <h3>Book a Free Estimate</h3>
+            <p>Fill this out and we'll call you back within 15 minutes.</p>
           </div>
           <div class="form-row">
-            <div class="fg"><label>Phone</label><input type="tel" placeholder="(555) 000-0000" required></div>
-            <div class="fg"><label>Email</label><input type="email" placeholder="john@example.com"></div>
+            <div class="fg"><label>First Name *</label><input type="text" placeholder="John" required></div>
+            <div class="fg"><label>Last Name *</label><input type="text" placeholder="Smith" required></div>
           </div>
+          <div class="form-row">
+            <div class="fg"><label>Phone *</label><input type="tel" placeholder="(416) 555-0000" required></div>
+            <div class="fg"><label>Email</label><input type="email" placeholder="john@email.com"></div>
+          </div>
+          <div class="fg"><label>City / Neighbourhood *</label><input type="text" placeholder="e.g. North York, Etobicoke, Scarborough..." required></div>
           <div class="fg">
-            <label>Service Needed</label>
+            <label>Service Needed *</label>
             <select required>
               <option value="" disabled selected>Select a service...</option>
-              <option>Heating — Furnace Repair</option>
-              <option>Heating — Furnace Installation</option>
-              <option>Cooling — AC Repair</option>
-              <option>Cooling — AC Installation</option>
-              <option>Ventilation / Air Quality</option>
-              <option>Smart Thermostat Installation</option>
+              <option>Furnace Repair — Emergency</option>
+              <option>Furnace Repair — Non-Emergency</option>
+              <option>New Furnace Installation</option>
+              <option>AC Repair</option>
+              <option>New AC Installation</option>
+              <option>Heat Pump Installation</option>
+              <option>Ventilation / HRV / Air Quality</option>
+              <option>Smart Thermostat (Ecobee / Nest)</option>
               <option>Annual Maintenance Plan</option>
-              <option>Emergency Service</option>
+              <option>Government Rebate Assessment</option>
               <option>Other</option>
             </select>
           </div>
-          <div class="fg"><label>Message (optional)</label><textarea placeholder="Describe your issue or question..."></textarea></div>
-          <button type="submit" class="form-submit"><i class="fa-solid fa-paper-plane"></i>Send My Request</button>
+          <div class="fg"><label>Tell Us More (optional)</label><textarea placeholder="Describe the issue, your home type, any details that help us prepare..."></textarea></div>
+          <div class="form-check">
+            <input type="checkbox" id="urgent">
+            <label for="urgent"><i class="fa-solid fa-bolt" style="color:#C8102E"></i> This is an emergency — please call me ASAP</label>
+          </div>
+          <button type="submit" class="form-submit">
+            <i class="fa-solid fa-paper-plane"></i> Send My Request
+          </button>
+          <p class="form-note"><i class="fa-solid fa-lock"></i> Your info is private. We never sell or share it.</p>
         </form>
       </div>
+
     </div>
   </div>
 </section>
 
-<!-- FOOTER -->
+<!-- ═══════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════ -->
 <footer class="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="nav-logo" style="margin-bottom:16px">
-          <div class="logo-icon">🍁</div>
-          <div class="logo-text"><strong>Maple Leaf HVAC</strong><span>Certified &amp; Trusted</span></div>
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg viewBox="0 0 56 64" fill="white" width="36"><path d="M28 2 L25 12 L14 9 L19 20 L6 22 L15 30 L9 42 L21 37 L19 50 L28 43 L37 50 L35 37 L47 42 L41 30 L50 22 L37 20 L42 9 L31 12 Z"/><rect x="25.5" y="43" width="5" height="19" rx="2.5"/></svg>
+            <div>
+              <strong>Maple Leaf HVAC</strong>
+              <em>Toronto's Comfort Experts</em>
+            </div>
+          </div>
+          <p>TSSA licensed HVAC company proudly serving the Greater Toronto Area since 2012. Real Canadians, keeping Canadian homes comfortable.</p>
+          <div class="footer-socials">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#"><i class="fa-brands fa-google"></i></a>
+          </div>
         </div>
-        <p>Canada's trusted HVAC experts. Keeping homes and businesses comfortable through every season since 2012.</p>
-        <div class="socials">
-          <a href="#" class="social"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#" class="social"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#" class="social"><i class="fa-brands fa-tiktok"></i></a>
-          <a href="#" class="social"><i class="fa-brands fa-google"></i></a>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Furnace &amp; Heating</a></li>
+            <li><a href="#services">Air Conditioning</a></li>
+            <li><a href="#services">Ventilation &amp; IAQ</a></li>
+            <li><a href="#services">24/7 Emergency Repair</a></li>
+            <li><a href="#services">Smart Thermostats</a></li>
+            <li><a href="#services">Maintenance Plans</a></li>
+          </ul>
         </div>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Heating Systems</a></li>
-          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Air Conditioning</a></li>
-          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Ventilation &amp; IAQ</a></li>
-          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Emergency Repairs</a></li>
-          <li><a href="#services"><i class="fa-solid fa-chevron-right"></i>Maintenance Plans</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="#about"><i class="fa-solid fa-chevron-right"></i>About Us</a></li>
-          <li><a href="#reviews"><i class="fa-solid fa-chevron-right"></i>Reviews</a></li>
-          <li><a href="#process"><i class="fa-solid fa-chevron-right"></i>How It Works</a></li>
-          <li><a href="#faq"><i class="fa-solid fa-chevron-right"></i>FAQ</a></li>
-          <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i>Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Stay Updated</h4>
-        <p style="color:rgba(255,255,255,.4);font-size:13px;margin-bottom:16px;line-height:1.7">Get seasonal HVAC tips and exclusive offers.</p>
-        <div class="newsletter">
-          <input type="email" placeholder="Enter your email...">
-          <button>Subscribe</button>
+
+        <div class="footer-col">
+          <h4>Service Areas</h4>
+          <ul>
+            <li><a href="#">Toronto (all neighbourhoods)</a></li>
+            <li><a href="#">North York</a></li>
+            <li><a href="#">Scarborough &amp; Etobicoke</a></li>
+            <li><a href="#">Mississauga &amp; Brampton</a></li>
+            <li><a href="#">Vaughan &amp; Richmond Hill</a></li>
+            <li><a href="#">Markham &amp; Thornhill</a></li>
+          </ul>
         </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:4165550192"><i class="fa-solid fa-phone-flip"></i>(416) 555-0192</a></li>
+            <li><a href="mailto:service@mapleleafhvac.ca"><i class="fa-solid fa-envelope"></i>service@mapleleafhvac.ca</a></li>
+            <li><a href="#"><i class="fa-solid fa-location-dot"></i>1450 O'Connor Dr, Toronto, ON</a></li>
+          </ul>
+          <div class="footer-hours">
+            <strong>Hours</strong>
+            <span>Mon–Fri: 7am–9pm</span>
+            <span>Sat–Sun: 8am–6pm</span>
+            <span class="emerg">Emergency: 24/7</span>
+          </div>
+        </div>
+
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>© 2025 Maple Leaf HVAC. All rights reserved.</p>
-      <div class="footer-links">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
-        <a href="#">Sitemap</a>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="fb-inner">
+        <p>© 2025 Maple Leaf HVAC Inc. All rights reserved. TSSA Licence #12345. Proudly serving Toronto &amp; the GTA.</p>
+        <div class="fb-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility</a>
+        </div>
       </div>
     </div>
   </div>
 </footer>
 
-<!-- FLOATING CALL BUTTON -->
-<div class="float-btn">
-  <div class="float-label">(888) 998-2195</div>
-  <a href="tel:8889982195" class="float-call"><i class="fa-solid fa-phone"></i></a>
+<!-- Floating call button -->
+<div class="float-wrap">
+  <div class="float-tip">(416) 555-0192</div>
+  <a href="tel:4165550192" class="float-btn" aria-label="Call us">
+    <i class="fa-solid fa-phone-flip"></i>
+  </a>
 </div>
 
 <script src="app.js"></script>
